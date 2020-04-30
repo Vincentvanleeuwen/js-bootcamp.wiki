@@ -96,3 +96,4 @@ Promise.all(promises)
   })
   .catch(err => console.error(err));
 ```
+
